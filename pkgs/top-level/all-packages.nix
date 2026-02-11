@@ -10157,8 +10157,6 @@ with pkgs;
 
   sddm-sugar-dark = libsForQt5.callPackage ../data/themes/sddm-sugar-dark { };
 
-  sgx-sdk = callPackage ../os-specific/linux/sgx/sdk { };
-
   sgx-psw = callPackage ../os-specific/linux/sgx/psw { };
 
   sinit = callPackage ../os-specific/linux/sinit {
