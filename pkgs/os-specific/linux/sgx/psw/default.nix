@@ -28,7 +28,7 @@ stdenv.mkDerivation rec {
     owner = "intel";
     repo = "confidential-computing.sgx";
     rev = "sgx_${versionTag}";
-    hash = "sha256-zNSL03Mx3VaTXh/VIDlhHnaWmnooKkPxWHoYMhf6WcU=";
+    hash = "sha256-gi4aNXHMHuPmc36JalALAXjIdn4COuXOZzC6dQRB6nU=";
     fetchSubmodules = true;
   };
 
